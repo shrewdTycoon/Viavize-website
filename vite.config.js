@@ -52,6 +52,7 @@ const resourceInputs = {
 // the sitemap below, so adding a page here lists it in the sitemap too.
 const pageInputs = {
   main: resolve(__dirname, 'index.html'),
+  products: resolve(__dirname, 'products/index.html'),
   thankYou: resolve(__dirname, 'thank-you/index.html'),
   websites: resolve(__dirname, 'marketing/capabilities/websites/index.html'),
   email: resolve(__dirname, 'marketing/capabilities/email/index.html'),

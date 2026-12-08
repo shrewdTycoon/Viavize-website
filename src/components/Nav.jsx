@@ -18,6 +18,7 @@ export default function Nav() {
   // Absolute paths so section links work from capability subpages too
   const links = [
     { label: 'What We Do', href: '/#what-we-do' },
+    { label: 'Products', href: '/products/' },
     { label: 'How We Work', href: '/#how-we-work' },
     { label: 'Why Viavize', href: '/#why-viavize' },
     { label: 'Resources', href: '/marketing/resources/' },
